@@ -1,2 +1,1 @@
-# SDM_Technology_Intern
-SDM_Technology_Intern
+# sdm-internship
